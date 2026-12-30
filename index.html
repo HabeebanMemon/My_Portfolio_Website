@@ -1,236 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Habeeban Memon - Porfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/02ef123b27.js" crossorigin="anonymous"></script>
-</head>
-
-<body>
-    <div id="header">
-        <div class="container">
-            <nav>
-                <img src="images/Black And Gold Elegant Boutique Logo.png" class="logo" width="180" height="180">
-                <img src="" alt="" sizes="" srcset="">
-                <ul id="sidemenu">  <!--uordered list(lik bullet points)-->
-                    <li><a href="#header">Home</a></li> <!--list me jeke items aahin-->
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
-                </ul>
-                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
-            </nav>
-            <div class="header-text">
-                <p>Front-End Developer</p>
-                <h1>Hi, I'm <span>Habeeban Memon</span></h1>
-            </div>
-        </div>
-    </div> <!--div=indicates class-->
-    <!-- -----about----- -->
-    <div id="about">
-        <div class="container"> <!--container=type of class-->
-            <div class="row">
-                <div class="about-col-1">
-                    <img src="images/WhatsApp Image 2024-11-19 at 12.54.29 PM.jpeg" > 
-                </div>
-                <div class="about-col-2">
-                    <h1 class="sub-title">About Me</h1>
-                    <p>Hi! I’m Habeeban Memon, an enthusiastic web developer in the making, currently honing my skills as a Front-End Developer intern at DigiSKED. 
-                      My passion lies in creating sleek, responsive, and user-friendly websites that not only meet modern standards but also make a difference in how users interact with technology. 
-                      Alongside mastering the fundamentals of coding and design, I am diving into real-world projects that challenge me to think creatively and prioritize user experience. 
-                      This portfolio is a snapshot of my journey so far, reflecting not only my technical growth but also my dedication to continuous learning.
-                       As I advance in this dynamic field, I aim to explore cutting-edge technologies, contribute to impactful projects,
-                        and evolve into a developer capable of solving complex problems with innovative solutions.
-
- 
-                        <br>Let’s connect and share ideas!</p>
-                         <div class="tab-titles">
-                            <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
-                            <p class="tab-links"onclick="opentab('Experience')">Experience</p>
-                            <p class="tab-links"onclick="opentab('Education')">Education</p>
-                         </div>
-                         <div class="tab-contents active-tab" id="Skills">
-                            <ul>
-                              <ul>
-                                <li><span>Front-End</span><br>Responsive Web Design and Development</li>
-                                <li><span>Matlab</span><br>Numerical Computing and Algorithm Development</li>
-                                <li><span>Arduino Programming</span><br>Embedded Systems and IoT Prototyping</li>
-                                <li><span>AutoCAD</span><br>2D and 3D CAD Modelling</li>
-                                <li><span>Multisim</span><br>Electronic Circuit Simulation and Design</li>
-                                <li><span>JAVA and C++</span><br>Object-Oriented Programming and Software Development</li>
-                            </ul>
-                            
-                            </ul>
-                         </div>
-                         <!--33:06-->
-                         <div class="tab-contents" id="Experience">
-                            <ul>
-                                <li><span>TechFusion Crew</span><br>Co-Founder</li>
-                                <li><span>MLSA Sukkur</span><br>Member</li>
-                                <li><span>Internship ast DigiSKED</span><br>Front-End Developer</li>
-                            </ul>
-                         </div>
-                         <div class="tab-contents" id="Education">
-                            <ul>
-                                <li><span>BE-Computer Systems Engineering</span><br>Sukkur IBA Univerisity</li>
-                                <li><span>Intermediate</span><br>Degree College Sukkur</li>
-                            </ul>
-                         </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!---------------Serivices----------------->
-    <div id="services">
-        <div class="container">
-            <h1 class="sub-title">My Services</h1>
-            <div class="services-list">
-               <div>
-                <i class="fa-solid fa-code"></i>
-                <h2>Web Design</h2>
-                <p>Crafting visually appealing and functional layouts for websites.</p>
-                <a href="#">Learn More</a>
-               </div> 
-               <div>
-                <i class="fa-solid fa-crop-simple"></i>
-                <h2>UX/UI Design</h2>
-                <p>Designing intuitive and engaging interfaces for seamless user experiences.</p>
-                <a href="#">Learn More</a>
-                
-               </div> 
-               <div>
-                <i class="fa-brands fa-app-store-ios"></i>
-                <h2>App Design</h2>
-                <p>Creating user-friendly designs for mobile or desktop applications.</p>
-                <a href="#">Learn More</a>
-               </div> 
-             
-            </div>
-        </div>
-    </div>
-    <!-- ---------portfolio---------- -->
-     <div id="portfolio">
-        <div class="container">
-            <h1 class="sub-title">My Work</h1>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pexels-goumbik-1419923.jpg">
-                    <div class="layer">
-                        <h3>Text To Voice(Matlab)</h3>
-                        <p>This MATLAB-based Text-to-Voice project converts written text into speech, offering an efficient and 
-                          user-friendly solution for accessibility and automation.
-                           It utilizes MATLAB's built-in functions to synthesize clear and natural-sounding audio from text input..</p>
-                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pexels-hellokellybrito-322338.jpg">
-                    <div class="layer">
-                        <h3>Quiz Game (Java GUI)</h3>
-                        <p>With a sleek and user-friendly interface, the game presents questions in a visually engaging manner, 
-                          tracks user responses, and provides instant feedback, 
-                          ensuring an enjoyable and educational experience.</p>
-                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pexels-nietjuh-1809340.jpg">
-                    <div class="layer">
-                        <h3>QUIZ (C++)</h3>
-                        <p>Interactive quiz with 20 questions, designed to test and engage users. It offered a user-friendly interface and delivered accurate results in real-time.</p>
-                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                    </div>
-                </div>
-            </div>
-            <a href="#" class="btn">See More</a>
-        </div>
-     </div>
-     <!-- --------Contact-------- -->
-      <div id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="contact-left">
-                    <h1 class="sub-title">Contact Me</h1>
-                    <p><i class="fa-solid fa-paper-plane"></i>HabeebanMemon@gmail.com</p>
-                    <p><i class="fa-duotone fa-solid fa-square-phone"></i>0300-1234567</p>
-                    <div class="social-icons"> <!--insert your profile urls here-->
-                        <a href="https://www.facebook.com/habiba.memom.5?mibextid=ZbWKwL"><i class="fa-brands fa-facebook"></i></a>
-                        <a href="https://www.instagram.com/habibaaa_khalid05/"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="https://www.linkedin.com/in/habiba-memon-15557b253?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fa-brands fa-linkedin"></i></a>
-                       
-                    </div>
-                    <a href="resume.docx" download class="btn btn2">Download CV</a> <!--attach your your cv -->
-                </div>
-                <div class="contact-right">
-                    <form name="submit-to-google-sheet">
-                        <input type="text" name="Name" placeholder="Your Name" required>
-                        <input type="email" name="Email" placeholder="Your Email" required>
-                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
-                        <button type="submit" class="btn btn2">Submit</button>
-                    </form>
-                    <span id="msg"></span>
-                </div>
-            </div>
-        </div>
-        <div class="copyright">
-            <p>Copyright © Habeeban. Made with <i class="fa-solid fa-heart"></i> by Habeeban</p>
-        </div>
-      </div>
-
-
-
-
-
-    <script>
-        var tablinks= document.getElementsByClassName("tab-links");
-        var tabcontents= document.getElementsByClassName("tab-contents");
-
-        function opentab(tabname){
-            for(tablink of tablinks){
-                tablink.classList.remove("active-link");
-            }
-            for(tabcontent of tabcontents){
-                tabcontent.classList.remove("active-tab");
-            }
-            event.currentTarget.classList.add("active-link");
-            document.getElementById(tabname).classList.add("active-tab");
-        }
-
-    </script> 
-
-    <script>
-        var sidemenu= document.getElementById("sidemenu");
-
-        function openmenu(){
-            sidemenu.style.right="0";
-        }
-        function closemenu(){
-            sidemenu.style.right="-200px";
-        }
-
-
-    </script>
-
-<script>
-    const scriptURL = 'https://script.google.com/macros/s/AKfycbzS1arqAss0xX-uid0ZeRj4WlH3h6ehe-XEtZ07cXMJ2DbzU7WK3ZX179rt0-dT8smDNQ/exec'
-    const form = document.forms['submit-to-google-sheet']
-    const msg= document.getElementById("msg")
-    form.addEventListener('submit', e => {
-      e.preventDefault()
-      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-        .then(response => {
-            msg.innerHTML="Message sent successfully!"
-            setTimeout(function(){
-                msg.innerHTML=""
-            }, 5000)
-            form.reset()
-        })
-        .catch(error => console.error('Error!', error.message))
-    })
-  </script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Habeeban Memon | AI Researcher</title><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<nav><a class="brand" href="#about">Habeeban Memon</a><div><a href="#about">About</a><a href="#questions">Research</a><a href="#current">Current work</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#collab">Contact</a><a class="btn" href="assets/MY_CV.pdf" target="_blank">CV</a></div></nav>
+<div class="page"><aside><div class="photo"><span>HM</span><img src="assets/Habeeban.jpeg" alt="Habeeban Memon" onerror="this.remove()"></div>
+<h1>Habeeban Memon</h1><p class="role">AI Researcher<br>MS Computer Science Scholar</p><p>Islamabad, Pakistan<br><a href="mailto:habeebanmemon73@gmail.com">habeebanmemon73@gmail.com</a></p>
+<p class="side"><a class="" href="https://github.com/HabeebanMemon" target="_blank" rel="noopener">GitHub</a><a class="" href="https://www.linkedin.com/in/habeeban-memon-15557b253/" target="_blank" rel="noopener">LinkedIn</a><a class="" href="https://scholar.google.com/citations?hl=en&user=NN9V4M8AAAAJ" target="_blank" rel="noopener">Google Scholar</a><a class="" href="https://www.researchgate.net/profile/Habeeban-Memon" target="_blank" rel="noopener">ResearchGate</a><a class="" href="https://www.kaggle.com/habeebanmemon" target="_blank" rel="noopener">Kaggle</a></p></aside>
+<main>
+<section id="about"><h2>About</h2><p class="lead">I build computer vision systems that find what is hard to see, from hidden debonds inside carbon fibre composites to small defects on manufactured parts.</p><p>I am an MS Computer Science scholar at COMSATS University Islamabad (Wah Campus) and a Computer Systems Engineer from Sukkur IBA University. My research connects deep learning, signal processing and physics-informed features, with explainability so that engineers can check why a model made its decision.</p><p>My current focus is industrial anomaly detection and perception for autonomous driving.</p></section>
+<section id="questions"><h2>Research questions</h2><div class="cards"><div><h3>Seeing weak defects</h3><p>How can low-contrast, subsurface or very small defects be detected reliably?</p></div><div><h3>Working beyond the lab</h3><p>How can a model stay accurate when the product, sensor or environment changes?</p></div><div><h3>Earning trust</h3><p>How can a model show the evidence behind its decision and how certain it is?</p></div></div></section>
+<section id="pipeline"><h2>Thesis pipeline</h2><p>From raw optical pulsed thermography to a 3D view of damage inside CFRP.</p><ol class="flow"><li><b>Detection</b><span>Locate defects in thermal sequences</span></li><li><b>Segmentation</b><span>Outline each defect pixel by pixel</span></li><li><b>Depth estimation</b><span>Estimate how deep it lies</span></li><li><b>3D reconstruction</b><span>Rebuild its shape</span></li></ol></section>
+<section id="interests"><h2>Research interests</h2><ul class="tags">
+<li>Machine learning and deep learning for industrial applications</li>
+<li>Computer vision</li>
+<li>Non-destructive testing and evaluation</li>
+<li>Digital signal processing</li>
+<li>Digital image processing</li>
+<li>Natural language processing</li>
+<li>Transformers</li>
+<li>Explainable AI</li></ul></section>
+<section id="current"><h2>Current work</h2><div class="now"><div><h3>Industrial anomaly detection</h3><p>Finding and localizing defects in manufactured products, including 2D and 3D inspection.</p><p class="meta">Benchmarks and datasets</p><ul class="tags">
+<li><a href="https://www.mvtec.com/company/research/datasets/mvtec-ad" target="_blank" rel="noopener">MVTec AD</a></li>
+<li><a href="https://www.mvtec.com/company/research/datasets/mvtec-3d-ad/downloads" target="_blank" rel="noopener">MVTec 3D-AD</a></li>
+<li><a href="https://github.com/amazon-science/spot-diff" target="_blank" rel="noopener">VisA</a></li>
+<li><a href="https://realiad4ad.github.io/Real-IAD" target="_blank" rel="noopener">Real-IAD</a></li></ul></div><div><h3>Autonomous driving perception</h3><p>Studying scene understanding for self-driving systems on standard road datasets.</p><p class="meta">Benchmarks and datasets</p><ul class="tags">
+<li><a href="https://www.cvlibs.net/datasets/kitti/" target="_blank" rel="noopener">KITTI</a></li>
+<li><a href="https://www.nuscenes.org/nuscenes" target="_blank" rel="noopener">nuScenes</a></li></ul></div></div></section>
+<section id="publications"><h2>Publications</h2><ol class="pubs">
+<li><h3>Debond Detection in CFRP Structures using Optical Pulse Thermography and Deep Learning</h3><p><b>H. Memon</b>, Z. U. Abidin, J. Ahmed, A. Siddiqua</p><p class="meta">IEEE iCoMET 2026, IEEE Xplore. Published</p><p>Compared YOLOv8, Faster R-CNN and Mask R-CNN; Mask R-CNN was the most accurate.</p><p class="links"><a class="" href="https://doi.org/10.1109/iCoMET69771.2026.11591843" target="_blank" rel="noopener">IEEE DOI</a></p></li>
+<li><h3>Mitigation of DDoS Attacks with Machine Learning, Deep Learning, and Transformers</h3><p>Z. U. Abidin, Haseeb, <b>H. Memon</b>, M. Younis, J. Ahmed</p><p class="meta">IJMCP, Vol. 2(1), 2024. Published</p><p>Benchmarked models for multi-class DDoS detection on CICDDoS2019.</p><p class="links"><a class="" href="https://doi.org/10.61503/Ijmcp.v2i1.181" target="_blank" rel="noopener">DOI</a></p></li>
+<li><h3>OPT-based Three-Channel Thermographic Fusion for Architecture-Independent Defect Detection and Segmentation in CFRP Composites</h3><p>Z. U. Abidin, <b>H. Memon</b>, J. Ahmed</p><p class="meta">Journal of Emerging Paradigms in Computing Systems, 2026. Under review</p><p>Fuses raw thermal intensity, PCA and TSR to isolate small, low-contrast defects.</p><p class="links"><a class="" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7355934" target="_blank" rel="noopener">SSRN preprint</a></p></li>
+<li><h3>Computational Depth Measurement in Thermographic Video: Overcoming Spatial Overfitting via Spatio-Temporal Decoupling</h3><p>Z. U. Abidin, <b>H. Memon</b>, J. Ahmed</p><p class="meta">Journal of Emerging Paradigms in Computing Systems, 2026. Under review</p><p>Uses 16 physics-informed features to predict defect depth and reconstruct 3D shape.</p><p class="links"><a class="" href="https://doi.org/10.48550/arXiv.2608.29223" target="_blank" rel="noopener">arXiv preprint</a></p></li>
+<li><h3>CMM-DSE: Cross-Modal Consistency-Guided Multimodal Fake News Detection via Dempster-Shafer Evidential Reasoning</h3><p><b>H. Memon</b>, Z. U. Abidin, U. A. Kamangar</p><p class="meta">Ready to submit, 2026</p><p>Uncertainty-aware multimodal forgery detection with explainable AI.</p><p class="links"></p></li></ol></section>
+<section id="projects"><h2>Thesis and projects</h2>
+<article><h3>Topology-aware 3D anomaly segmentation (TopoTTA)</h3><p class="meta">3D vision, multimodal fusion, test-time adaptation</p><p>Combines Cross-Modal Feature Mapping heatmaps with Topological Test-Time Adaptation on MVTec 3D-AD to improve defect localization under domain shift.</p><p class=links><a class="btn" href="https://github.com/HabeebanMemon/TopoTTA_MVTec_3D_AD" target="_blank" rel="noopener">Code on GitHub</a></p></article>
+<article><h3>Subsurface defect detection in CFRP using optical pulsed thermography</h3><p class="meta">B.Eng. thesis, May 2025 to May 2026</p><p>An end-to-end pipeline: detection, segmentation, depth estimation and 3D reconstruction for non-destructive testing.</p><p class=links><a class="btn" href="assets/THESIS%20Complete.pdf" target="_blank" rel="noopener">Read thesis (PDF)</a><a class="btn alt" href="https://github.com/HabeebanMemon/CFRP-Subsurface-Defect-Detection-OPT" target="_blank" rel="noopener">Code on GitHub</a></p></article><ul class="more">
+<li><a class="" href="https://github.com/HabeebanMemon/HospitalManagmentSystem" target="_blank" rel="noopener">Hospital Management System</a><span>ASP.NET, C#, SQL Server. <a class="" href="http://chms.somee.com" target="_blank" rel="noopener">Live site</a></span></li>
+<li><a class="" href="https://github.com/HabeebanMemon/Speech-Enhancement-through-Advanced-DSP-Techniques" target="_blank" rel="noopener">Speech enhancement with advanced DSP</a><span>STFT, spectral subtraction, noise gating</span></li>
+<li><a class="" href="https://github.com/HabeebanMemon/Real-Time-Speech-Enhancement-System-Using-DSP-Techniques" target="_blank" rel="noopener">Real-time speech enhancement</a><span>Spectral subtraction, Butterworth filtering</span></li>
+<li><a class="" href="https://github.com/HabeebanMemon/Image-Compression-Analysis" target="_blank" rel="noopener">Image compression analysis</a><span>JPEG and JPEG2000 compared with PSNR, SSIM</span></li>
+<li><a class="" href="https://github.com/HabeebanMemon/smart-elevator-controller" target="_blank" rel="noopener">Smart elevator controller</a><span>Moore FSM in Verilog</span></li>
+<li><a class="" href="https://github.com/HabeebanMemon/iot-health-monitor-esp32" target="_blank" rel="noopener">IoT health monitor</a><span>ESP32, pulse and temperature sensing</span></li>
+<li><a class="" href="https://github.com/HabeebanMemon/obstacle-aware-ros2-bot" target="_blank" rel="noopener">Obstacle-aware ROS 2 robot</a><span>Gazebo, URDF, sonar and camera</span></li>
+<li><a class="" href="https://github.com/HabeebanMemon/matlab-voice-recognition-fft" target="_blank" rel="noopener">Voice recognition with FFT</a><span>MATLAB speaker identification</span></li>
+<li><a class="" href="https://github.com/HabeebanMemon/Student-Management-System" target="_blank" rel="noopener">Student management system</a><span>MySQL, role-based access, ML analytics</span></li></ul></section>
+<section id="experience"><h2>Experience</h2>
+<article><h3>AI and Web Development Intern</h3><p class="meta">VitaNova, International Alliance for Sciences. Remote, Jul to Aug 2025</p><p>Integrated AI tools into research and clinical workflows with ethical AI frameworks.</p></article>
+<article><h3>Systems Engineering Intern</h3><p class="meta">State Life Insurance Corporation of Pakistan. Sukkur, Jun to Jul 2025</p><p>Analyzed digital infrastructure and workflows and proposed digitization of claim tracking.</p></article></section>
+<section id="education"><h2>Education</h2>
+<article><h3>MS Computer Science</h3><p class="meta">COMSATS University Islamabad, Wah Campus. Sep 2026 to Jun 2028</p><p>In progress.</p></article>
+<article><h3>B.Eng. Computer Systems Engineering</h3><p class="meta">Sukkur IBA University. Sep 2022 to May 2026</p><p>CGPA 3.53/4.00. PEC accredited, Level II (Washington Accord).</p></article></section>
+<section id="skills"><h2>Skills</h2><dl><dt>Programming</dt><dd>Python, MATLAB, SQL, Verilog, C#, HTML/CSS, ASP.NET</dd><dt>Machine learning</dt><dd>scikit-learn, XGBoost, LightGBM, SVR, Random Forest</dd><dt>Deep learning</dt><dd>PyTorch, TensorFlow, Keras, ViT, DeBERTa-v3, BLIP, RT-DETR, UNet, DeepLabV3+, LSTM, LLMs</dd><dt>Vision and NLP</dt><dd>OpenCV, YOLO, Mask R-CNN, HuggingFace, BERT, TF-IDF</dd><dt>Explainable AI</dt><dd>SHAP, Grad-CAM, LIME</dd><dt>Tools and data</dt><dd>NumPy, SciPy, Pandas, Git, Streamlit, n8n, MySQL, SQL Server, ESP32, Arduino</dd></dl></section>
+<section id="certs"><h2>Certifications</h2><ul>
+<li><a class="" href="https://www.udemy.com/certificate/UC-a83a4081-0607-4cff-a5cd-acbdb0b7bcd1" target="_blank" rel="noopener">Deep Learning Specialization (Udemy)</a></li>
+<li><a class="" href="https://www.coursera.org/account/accomplishments/specialization/OI2BG4LQTSBF" target="_blank" rel="noopener">Machine Learning Specialization</a></li>
+<li><a class="" href="https://www.coursera.org/account/accomplishments/records/WXUDC966IVO9" target="_blank" rel="noopener">Advanced Learning Algorithms</a></li>
+<li><a class="" href="https://www.coursera.org/account/accomplishments/records/6NOYBV68ZYE2" target="_blank" rel="noopener">Unsupervised Learning, Recommenders, Reinforcement Learning</a></li>
+<li><a class="" href="https://www.coursera.org/account/accomplishments/verify/80M6YK77N1YF" target="_blank" rel="noopener">Supervised ML: Regression and Classification</a></li></ul></section><section id="collab"><h2>Work with me</h2><p>I am open to research collaborations in industrial inspection, autonomous perception and explainable AI.</p><p><a class="btn" href="mailto:habeebanmemon73@gmail.com?subject=Research%20collaboration">Email me</a></p></section>
+<footer>© 2026 Habeeban Memon</footer></main></div><script>
+const pubs=[...document.querySelectorAll('.pubs>li')],bar=document.createElement('p');bar.className='filters';
+['All','Published','Under review','Ready to submit'].forEach((f,i)=>{const b=document.createElement('button');b.textContent=f;b.setAttribute('aria-pressed',i==0);
+b.onclick=()=>{bar.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));pubs.forEach(l=>l.hidden=f!='All'&&!l.querySelector('.meta').textContent.includes(f))};bar.append(b)});
+document.querySelector('.pubs').before(bar);
+pubs.forEach(l=>{const t=[l.querySelector('h3'),l.querySelector('p'),l.querySelector('.meta')].map(e=>e.textContent).join('. '),b=document.createElement('button');b.textContent='Copy citation';
+b.onclick=()=>navigator.clipboard.writeText(t).then(()=>b.textContent='Copied',()=>prompt('Copy citation',t));l.querySelector('.links').append(' ',b)});
+</script></body></html>
